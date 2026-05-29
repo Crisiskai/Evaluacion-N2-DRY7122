@@ -1,0 +1,14 @@
+body {
+    background: lightsteelblue;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 80px;
+}
+
+h1 {
+    color: #1f2933;
+}
+
+h2, p {
+    color: #334e68;
+}
